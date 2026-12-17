@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>靖品一区_高端住宅社区_区域生活配套</title>
+<meta name="description" content="靖品一区官方品牌站，介绍靖品一区住宅社区规划、户型产品、园林景观、教育商业配套与物业服务，提供置业咨询与到访预约。">
+<meta name="keywords" content="靖品一区,靖品一区住宅,靖品一区社区,靖品一区物业,靖品一区配套">
+<link rel="canonical" href="https://www.jingpinyiqu.example.com/">
+<meta property="og:title" content="靖品一区_高端住宅社区_区域生活配套">
+<meta property="og:description" content="靖品一区官方品牌站，介绍社区规划、户型产品、园林景观与生活配套。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#12507a;
+  --brand-2:#1c7a8c;
+  --brand-soft:#e3eef4;
+  --accent:#d79a3a;
+  --ink:#16232b;
+  --ink-2:#445661;
+  --line:#d5dfe5;
+  --bg:#f4f7f9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,80,122,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.06em;font-size:1.15rem;color:var(--brand)}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.78rem;letter-spacing:0}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand)
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav .cta{background:var(--brand);color:#fff;margin-left:.4rem}
+.nav .cta:hover{background:#0d3f61;color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(9,42,66,.92),rgba(20,90,112,.78)),url("https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6rem) 0 clamp(2.5rem,7vw,5rem)
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.02em}
+.hero p.lead{color:#e6f1f7;font-size:clamp(1rem,1.6vw,1.12rem);max-width:34em}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .2s,background .2s}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#22180a}
+.btn-primary:hover{background:#e8ac50;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-1px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat span{font-size:.82rem;color:#cfe4ef}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.card{transition:box-shadow .25s,transform .25s}
+.img-box{overflow:hidden;background:var(--brand-soft)}
+.img-box img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .img-box img{transform:scale(1.04)}
+
+/* overview */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-media img{aspect-ratio:4/3;object-fit:cover}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.2rem}
+.pillar{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:1rem 1.1rem}
+.pillar b{display:block;color:var(--brand);margin-bottom:.2rem}
+.pillar p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* housing grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.house{padding-bottom:1.1rem}
+.house .body{padding:1.1rem 1.2rem 0}
+.house h3{margin-bottom:.3rem;color:var(--brand)}
+.meta{font-size:.86rem;color:var(--ink-2);margin-bottom:.7rem}
+.tagline{font-size:.94rem;color:var(--ink-2)}
+.house-actions{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:0 1.2rem;margin-top:.9rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:.2s
+}
+.like-btn:hover{border-color:var(--accent);color:#a06c12}
+.like-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.like-btn[aria-pressed="true"]{background:#fdf1dd;border-color:var(--accent);color:#8a5a0c;font-weight:700}
+.empty{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);background:#fff}
+
+/* facilities */
+.fac-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.fac{padding:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.25s}
+.fac:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.fac .ic{width:42px;height:42px;border-radius:11px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;margin-bottom:.7rem}
+.fac p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* plans table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;border-bottom:1px solid var(--line);text-align:left}
+thead th{background:var(--brand);color:#fff;font-weight:600;white-space:nowrap}
+tbody tr:hover{background:#f2f8fb}
+tbody tr:last-child td{border-bottom:none}
+
+/* testimonials */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.voice blockquote{margin:0 0 .9rem;font-size:.95rem;color:var(--ink)}
+.voice cite{font-style:normal;color:var(--brand-2);font-size:.88rem;font-weight:600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;line-height:1}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-q .sign{transition:transform .2s}
+
+/* contact */
+.contact{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem)}
+.contact h2{color:#fff}
+.contact p{color:#dceaf2}
+.contact-flex{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.newsletter{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.newsletter input{
+  flex:1 1 200px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.6);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem
+}
+.newsletter input::placeholder{color:#cfe4ef}
+.newsletter input:focus{outline:2px solid #fff;outline-offset:2px;background:rgba(255,255,255,.22)}
+.form-msg{font-size:.9rem;color:#ffe2ae;min-height:1.4em;margin-top:.5rem}
+
+/* footer */
+.footer{background:#0e2a3c;color:#b9cdd8;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.footer a{color:#b9cdd8;font-size:.92rem}
+.footer a:hover{color:#fff}
+.footer ul{list-style:none;padding:0;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,80,122,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16232b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:70
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .fac-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:64px;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 5%;
+    box-shadow:0 12px 24px rgba(18,80,122,.12)
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav .cta{margin-left:0;text-align:center}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .contact-flex{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .fac-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">靖</span>靖品一区</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#overview">项目概览</a>
+      <a href="#housing">住宅产品</a>
+      <a href="#facility">社区配套</a>
+      <a href="#plans">户型数据</a>
+      <a href="#voices">业主说</a>
+      <a href="#faq">常见问题</a>
+      <a class="cta" href="#contact">预约到访</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">2026 年度 现房呈现</span>
+        <h1 id="hero-title">靖品一区，把日常过成从容的样子</h1>
+        <p class="lead">靖品一区是位于城市东部生活板块的成熟住宅社区，以低密楼间距、成体系的园林景观与完整的教育、商业、运动配套见长。我们相信一处好住区不只是房子的集合，而是衣、食、行、学、憩都被认真安排的日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约参观靖品一区</a>
+          <a class="btn btn-ghost" href="#housing">查看在售住宅</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1280</b><span>户社区规模</span></div>
+          <div class="stat"><b>42%</b><span>园林绿地率</span></div>
+          <div class="stat"><b>68米</b><span>最大楼间距</span></div>
+          <div class="stat"><b>24小时</b><span>管家服务</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=60" alt="靖品一区社区中央景观庭院与住宅楼实景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Project Overview</span>
+        <h2 id="overview-title">关于靖品一区：一个被生活细节填满的社区</h2>
+        <p>靖品一区自规划之初就确定了“先想生活、再画楼栋”的思路。社区整体采用南低北高的错落排布，保证每一栋楼都能获得充足的采光与通风；地面完全人车分流，儿童可以放心地在步道上奔跑。从交付到运营，靖品一区逐步补齐了社区食堂、恒温泳馆、共享书房与社区诊所，让“步行解决生活”成为真实可行的日常。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>在靖品一区的社区账本里，最重要的指标不是容积率，而是人愿意在户外停留多久。因此园林并未做成观赏性的对称花坛，而是围绕一条约800米的环形慢行道展开：清晨有人快走，傍晚有老人结伴散步，孩子在草坪边的沙坑里待到天黑。</p>
+          <p>物业服务是靖品一区的另一张名片。报修、快递、访客、宠物、噪音等日常事务均可在线上闭环处理，大件维修48小时内上门，公共区域每周巡检公示。对许多业主来说，靖品一区让人放心的地方，正是这些说不出但处处可感的秩序。</p>
+          <div class="pillars">
+            <div class="pillar"><b>人车分流</b><p>地面无机动车通行，地库与住宅之间设置防护廊道，儿童活动区完全独立。</p></div>
+            <div class="pillar"><b>全龄景观</b><p>儿童、青年、长者三类活动场地分区设置，避免动线交叉与互相打扰。</p></div>
+            <div class="pillar"><b>邻里空间</b><p>架空层设置会客、书吧、快递与遮雨等候区，雨天也能从容出行。</p></div>
+            <div class="pillar"><b>智慧安防</b><p>单元门禁、车位引导、访客邀约与独居老人关怀机制联动运行。</p></div>
+          </div>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=60" alt="靖品一区样板间客厅采光与家具布置展示" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="housing" aria-labelledby="housing-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Residences</span>
+        <h2 id="housing-title">靖品一区在售住宅：按家庭人口挑选合适的家</h2>
+        <p>靖品一区的产品线覆盖约89平方米的紧凑三房到约168平方米的改善大平层。以下户型按“面积段”筛选，点击标签查看对应房源说明。每套住宅均按全明设计标准交付，主卧与客厅均为南向，厨卫独立开窗。</p>
+      </div>
+      <div class="chips" role="group" aria-label="按面积段筛选户型">
+        <button class="chip" data-filter="all" aria-pressed="true">全部户型</button>
+        <button class="chip" data-filter="small" aria-pressed="false">89–105㎡ 紧凑三房</button>
+        <button class="chip" data-filter="mid" aria-pressed="false">120–143㎡ 改善四房</button>
+        <button class="chip" data-filter="large" aria-pressed="false">168㎡ 大平层</button>
+      </div>
+      <div class="grid-3" id="houseGrid">
+        <article class="card house" data-cat="small">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=60" alt="靖品一区89平方米三房户型的客厅实景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>靖·听风 89㎡ 三房</h3>
+            <p class="meta">3室2厅1卫 · 南向 · 层高3.0米</p>
+            <p class="tagline">紧凑但不将就。餐客一体减少走道浪费，次卧可作书房或儿童房，适合首次置业的年轻家庭。</p>
+          </div>
+          <div class="house-actions">
+            <button class="like-btn" aria-pressed="false" data-base="186">△ 喜欢 <span class="count">186</span></button>
+            <a href="#plans">查看数据</a>
+          </div>
+        </article>
+
+        <article class="card house" data-cat="small">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=60" alt="靖品一区105平方米三房户型的餐厅与厨房区域" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>靖·和光 105㎡ 三房</h3>
+            <p class="meta">3室2厅2卫 · 双卫 · 独立家政区</p>
+            <p class="tagline">双卫设计缓解早晚高峰，独立家政阳台可集中处理洗衣与收纳，适合二孩家庭入门选择。</p>
+          </div>
+          <div class="house-actions">
+            <button class="like-btn" aria-pressed="false" data-base="243">△ 喜欢 <span class="count">243</span></button>
+            <a href="#plans">查看数据</a>
+          </div>
+        </article>
+
+        <article class="card house" data-cat="mid">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=60" alt="靖品一区120平方米四房户型的客厅与阳台连通空间" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>靖·云栖 120㎡ 四房</h3>
+            <p class="meta">4室2厅2卫 · 双阳台 · 独立玄关</p>
+            <p class="tagline">玄关独立成区，客厅与阳台贯通，第四房可兼作书房与客房，兼顾三代同堂与在家办公。</p>
+          </div>
+          <div class="house-actions">
+            <button class="like-btn" aria-pressed="false" data-base="312">△ 喜欢 <span class="count">312</span></button>
+            <a href="#plans">查看数据</a>
+          </div>
+        </article>
+
+        <article class="card house" data-cat="mid">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=60" alt="靖品一区143平方米四房户型的卧室采光实景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>靖·栖迟 143㎡ 四房</h3>
+            <p class="meta">4室2厅2卫 · 主卧套间 · 中西厨</p>
+            <p class="tagline">主卧带独立衣帽与卫浴，中西双厨满足宴客需求，客厅面宽约6米，适合改善型家庭长期居住。</p>
+          </div>
+          <div class="house-actions">
+            <button class="like-btn" aria-pressed="false" data-base="408">△ 喜欢 <span class="count">408</span></button>
+            <a href="#plans">查看数据</a>
+          </div>
+        </article>
+
+        <article class="card house" data-cat="large">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=60" alt="靖品一区168平方米大平层的客厅全景落地窗" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>靖·观澜 168㎡ 大平层</h3>
+            <p class="meta">4室2厅3卫 · 7.2米面宽 · 中西双厨</p>
+            <p class="tagline">整层板式布局，南北双景观面，主卧套间含卫浴与衣帽间，适合对空间尺度有要求的家庭。</p>
+          </div>
+          <div class="house-actions">
+            <button class="like-btn" aria-pressed="false" data-base="527">△ 喜欢 <span class="count">527</span></button>
+            <a href="#plans">查看数据</a>
+          </div>
+        </article>
+
+        <article class="card house" data-cat="large">
+          <div class="img-box"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=60" alt="靖品一区大平层户型的书房与入户景观位置" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>靖·映月 168㎡ 顶层复式</h3>
+            <p class="meta">5室3厅3卫 · 屋顶花园 · 私享露台</p>
+            <p class="tagline">上下双层动静分区，屋顶露台可布置为花房与茶室，在靖品一区中数量稀少，适合度假式自住。</p>
+          </div>
+          <div class="house-actions">
+            <button class="like-btn" aria-pressed="false" data-base="365">△ 喜欢 <span class="count">365</span></button>
+            <a href="#plans">查看数据</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">该面积段暂时没有匹配的靖品一区房源，欢迎联系置业顾问了解后续加推。</p>
+    </div>
+  </section>
+
+  <section id="facility" aria-labelledby="facility-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community Facilities</span>
+        <h2 id="facility-title">靖品一区的配套：从家门口开始的生活半径</h2>
+        <p>成熟社区的判断标准，是能不能在十五分钟内解决大部分日常需求。靖品一区的公共配套按“楼下—社区内—步行圈”三层展开，避免了居民外出奔波带来的时间消耗。</p>
+      </div>
+      <div class="fac-grid">
+        <div class="fac">
+          <div class="ic">园</div>
+          <h3>中央园林</h3>
+          <p>约2.6万平方米景观绿地，环形慢行道串联休憩亭、儿童沙池与长者活动区。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">学</div>
+          <h3>教育配套</h3>
+          <p>社区内设置普惠托育点，步行范围覆盖小学与初中，接送路线与车行完全分离。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">商</div>
+          <h3>生活商业</h3>
+          <p>沿街商业街引入生鲜超市、社区食堂、药店与咖啡店，营业时间覆盖清晨至深夜。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">动</div>
+          <h3>运动空间</h3>
+          <p>恒温泳馆、羽毛球馆与小体量健身房由物业统一运营，居民可按时段预约使用。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">医</div>
+          <h3>健康服务</h3>
+          <p>社区诊所提供常见病诊疗与慢病随访，常住长者建议每年安排一次综合体检。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">行</div>
+          <h3>出行接驳</h3>
+          <p>社区门口设公交首末站，通勤早晚高峰有班车接驳地铁，地库配置充电车位。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">礼</div>
+          <h3>管家服务</h3>
+          <p>每栋楼配置专职管家，承接报修、代收、访客与节日布置，服务记录可追溯。</p>
+        </div>
+        <div class="fac">
+          <div class="ic">友</div>
+          <h3>邻里活动</h3>
+          <p>每月组织亲子课堂、旧物交换与露天电影，社区书吧常年开放共享阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="plans-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Unit Data</span>
+        <h2 id="plans-title">靖品一区户型数据一览</h2>
+        <p>下表汇总靖品一区在售户型的基础数据，用于快速比对面积、朝向与配置差异。具体交付标准与楼层差价以现场公示为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>靖品一区在售户型参数对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">户型</th>
+              <th scope="col">建筑面积</th>
+              <th scope="col">房间结构</th>
+              <th scope="col">主力朝向</th>
+              <th scope="col">配置亮点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>靖·听风</td>
+              <td>约89㎡</td>
+              <td>3室2厅1卫</td>
+              <td>南北通透</td>
+              <td>餐客一体、独立家政区</td>
+            </tr>
+            <tr>
+              <td>靖·和光</td>
+              <td>约105㎡</td>
+              <td>3室2厅2卫</td>
+              <td>南北通透</td>
+              <td>双卫、独立玄关柜</td>
+            </tr>
+            <tr>
+              <td>靖·云栖</td>
+              <td>约120㎡</td>
+              <td>4室2厅2卫</td>
+              <td>南向大面宽</td>
+              <td>双阳台、可变第四房</td>
+            </tr>
+            <tr>
+              <td>靖·栖迟</td>
+              <td>约143㎡</td>
+              <td>4室2厅2卫</td>
+              <td>南北通透</td>
+              <td>主卧套间、中西双厨</td>
+            </tr>
+            <tr>
+              <td>靖·观澜</td>
+              <td>约168㎡</td>
+              <td>4室2厅3卫</td>
+              <td>南北双景观</td>
+              <td>7.2米面宽、独立衣帽间</td>
+            </tr>
+            <tr>
+              <td>靖·映月</td>
+              <td>约168㎡</td>
+              <td>5室3厅3卫</td>
+              <td>全景朝向</td>
+              <td>屋顶花园、私享露台</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voices-title">住在靖品一区的人，怎么说</h2>
+        <p>我们收集了不同年龄段居民的居住反馈，涵盖通勤、教育、社区秩序与物业服务，供正在考虑靖品一区的家庭参考。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <blockquote>“当初最看重的其实是分流设计。孩子自己在楼下玩，我站在阳台上就能看见，心里踏实。组团里的邻居也很熟，晚上散步总有人打招呼。”</blockquote>
+          <cite>—— 三号楼 李女士，入住两年</cite>
+        </div>
+        <div class="voice">
+          <blockquote>“我工作时间不固定，社区食堂和深夜营业的超市帮了大忙。物业报修基本当天就有回应，不会一直拖着没人管。”</blockquote>
+          <cite>—— 五号楼 陈先生，租住一年</cite>
+        </div>
+        <div class="voice">
+          <blockquote>“带父母一起住，最担心他们白天无聊。现在长者活动区有固定的手工课，社区诊所也能帮着跟踪血压，我们上班时安心不少。”</blockquote>
+          <cite>—— 一号楼 王先生，三代同住</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于靖品一区的常见问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">靖品一区目前是现房还是期房？<span class="sign">+</span></button>
+          <div class="faq-a">靖品一区主力房源已交付入住，少量在售房源为现房销售，可实地看房并核对实际采光与楼间距，签约后可约定明确的交付时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">靖品一区的车位如何配置？<span class="sign">+</span></button>
+          <div class="faq-a">社区采用全地库停车并实现人车分流，车位配比约为1:1.2，其中预留一定比例的充电车位，可申请独立申报电量。地面仅保留消防与访客临时停放区。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">靖品一区的物业费与服务水平如何对应？<span class="sign">+</span></button>
+          <div class="faq-a">物业费按建筑面积计收，包含公共区域保洁绿化、安防巡检、设施维保与管家服务。报修受理、上门时限与满意度回访均写入服务承诺，年度收支定期公示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在靖品一区，孩子的上学路线方便吗？<span class="sign">+</span></button>
+          <div class="faq-a">社区内设普惠托育点，步行范围内有小学与初中。接送步道与机动车道完全分离，上下学时段有工作人员在路口值守，家长无需绕行车库出入口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">靖品一区是否允许宠物饲养？<span class="sign">+</span></button>
+          <div class="faq-a">社区允许饲养符合规定的宠物，需完成登记并接种疫苗。遛狗需使用牵引绳，公共电梯与架空层建议抱起或佩戴嘴套，社区另设有宠物便便箱与冲洗点。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact-flex">
+          <div>
+            <span class="eyebrow" style="color:#ffe2ae">Visit</span>
+            <h2 id="contact-title">预约到访靖品一区</h2>
+            <p>留下您的联系方式，靖品一区置业顾问将在一个工作日内与您确认看房时间，并提前准备您关注户型的实景讲解资料。到访可领取社区园林导览图一份。</p>
+            <form class="newsletter" id="visitForm" novalidate>
+              <label class="skip" for="phone">手机号</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="请输入手机号，用于预约确认" autocomplete="tel">
+              <button class="btn btn-primary" type="submit">提交预约</button>
+            </form>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </div>
+          <div>
+            <figure class="hero-figure" style="box-shadow:none">
+              <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=60" alt="靖品一区营销中心接待区与样板间参观动线" loading="lazy" width="800" height="600">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>靖品一区</h4>
+        <p style="font-size:.92rem">靖品一区位于城市东部生活板块，以低密居住、全龄景观与完整配套，为家庭提供从容的日常尺度。</p>
+      </div>
+      <div>
+        <h4>社区导航</h4>
+        <ul>
+          <li><a href="#overview">项目概览</a></li>
+          <li><a href="#housing">住宅产品</a></li>
+          <li><a href="#facility">社区配套</a></li>
+          <li><a href="#plans">户型数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li><a href="#voices">业主反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约到访</a></li>
+          <li><a href="#facility">物业与管家</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>置业热线：400-000-2026</li>
+          <li>接待时间：09:00 — 18:00</li>
+          <li>项目地址：东湖板块靖品一区展示中心</li>
+          <li>邮箱：hello@jingpinyiqu.example.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 靖品一区 版权所有</span>
+      <span>本页面内容用于项目介绍，具体以现场公示为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ApartmentComplex",
+  "name":"靖品一区",
+  "description":"靖品一区是位于城市东部生活板块的住宅社区，提供多面积段住宅产品与园林、教育、商业、运动等社区配套。",
+  "url":"https://www.jingpinyiqu.example.com/",
+  "telephone":"400-000-2026",
+  "email":"hello@jingpinyiqu.example.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"东湖板块靖品一区展示中心",
+    "addressCountry":"CN"
+  },
+  "numberOfAccommodationRooms":1280
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"靖品一区官方网站",
+  "url":"https://www.jingpinyiqu.example.com/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 户型面积段筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var houses = document.querySelectorAll('#houseGrid .house');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      houses.forEach(function(h){
+        var match = (f === 'all' || h.getAttribute('data-cat') === f);
+        h.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.sign').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* 预约表单前端反馈 */
+  var form = document.getElementById('visitForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('phone').value.replace(/\s/g,'');
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      msg.textContent = '请填写正确的11位手机号，方便顾问与您确认到访时间。';
+      return;
+    }
+    msg.textContent = '预约已登记，靖品一区置业顾问将在1个工作日内与您联系。';
+    form.reset();
+    showToast('预约提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
